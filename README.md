@@ -1,6 +1,6 @@
 
 <!-- ✨ HEADER -->
-<h1 align="center">Hola💕, I'm Carren with a C!</h1>
+<h1 align="center">hola💕, i'm carren with a C!</h1>
 
 <h3 align="center">
   Computer Engineering Student | Florida International University
