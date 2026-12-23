@@ -25,12 +25,10 @@ I'm a Computer Engineering student at <b>Florida International University (FIU)<
 Outside the classroom, you'll find me teaching Calculus and Physics, helping students explore engineering tools like Arduino, or working on projects that challenge me to think beyond the textbook.
 </p>
 
-- 🎓 Computer Engineering @ FIU
-- 🏅 FIU Honors College
+- 🏅 FIU Honors College, Dean's List
 - 👩🏽‍🏫 Student Learning Assistant & Peer Mentor
 - ⚡ Interested in Embedded Systems, Robotics & Intelligent Automation
 - 💻 Exploring AI, Machine Learning & Software Development
-- 🌍 Passionate about technology, education & community impact
 
 <h3>✨ Currently Exploring</h3>
 
