@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm Carren with a C</h1>
+<h1 align="center">Hola💕, I'm Carren with a C</h1>
+
 <h3 align="center">I am a passionate Computer Engineering student from Florida International University (FIU).Outside of class you will find me teaching students Calculus, Physics and how to use engineering tools such as Arduino. I am currently a Sophomore and hope to learn new skills in my journey.
 </h3>
 
@@ -8,7 +9,6 @@
 
 - 🌱 I’m currently learning **Machine Learning, AI, Type Script**
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
